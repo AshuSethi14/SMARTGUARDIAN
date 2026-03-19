@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Production Palette -->
+    <color name="primary">#1A237E</color>
+    <color name="primary_variant">#0D47A1</color>
+    <item name="primary_dark" type="color">#0D47A1</item>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#FF5252</color>
+    <color name="secondary_variant">#D32F2F</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="background">#F8F9FA</color>
+    <color name="background_start">#F8F9FA</color>
+    <color name="background_end">#E8EAF6</color>
+    <color name="on_background">#212121</color>
+
+    <color name="surface">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="on_surface">#212121</color>
+
+    <color name="error">#B00020</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <color name="success">#388E3C</color>
+    <color name="warning">#FBC02D</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+
+    <!-- Legacy / Expected Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey_text">#757575</color>
+    <color name="accent">#FF5252</color>
+
+    <!-- Gradient Colors -->
+    <color name="grad_start">#1A237E</color>
+    <color name="grad_end">#3949AB</color>
+
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#BDBDBD</color>
+
+    <!-- Splash Screen Background -->
+    <color name="splash_bg">#020824</color>
+</resources>
